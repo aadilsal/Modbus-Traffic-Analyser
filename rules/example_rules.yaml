@@ -1,0 +1,30 @@
+allowed_clients:
+  - "10.0.0.5"
+
+allowed_servers:
+  - "10.0.0.10"
+
+allowed_unit_ids:
+  - 1
+
+# Common "safe-ish" read function codes: 1,2,3,4
+# Writes: 5,6,15,16
+blocked_function_codes:
+  - 43   # 0x2B (Encapsulated Interface Transport) often not expected in simple plants
+
+unusual_function_codes:
+  - 8    # Diagnostics
+  - 20   # Read File Record
+  - 21   # Write File Record
+  - 22   # Mask Write Register
+  - 23   # Read/Write Multiple Registers
+  - 24   # Read FIFO Queue
+
+# Addresses to treat as sensitive (project-specific). These are logical addresses from the PDU.
+write_sensitive_ranges:
+  - { start: 0, end: 50 }
+  - { start: 40000, end: 40100 }
+
+# Coarse write-volume threshold for the analyzed dataset slice.
+max_writes_per_src_per_minute: 30
+

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Analyzer outputs (generated)
+report.json
+report.txt
+*.report.json
+*.report.txt
+
+# Captures / local traffic files (keep curated samples)
+*.pcap
+*.pcapng
+!samples/*.pcap
+!samples/*.pcapng
+

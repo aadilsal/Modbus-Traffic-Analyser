@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-30T12:00:00Z","src_ip":"10.0.0.5","dst_ip":"10.0.0.10","src_port":50123,"dst_port":502,"unit_id":1,"function_code":3,"address":100,"quantity":10,"kind":"request"}
+{"timestamp":"2026-03-30T12:00:01Z","src_ip":"10.0.0.99","dst_ip":"10.0.0.10","src_port":50124,"dst_port":502,"unit_id":1,"function_code":6,"address":10,"value":123,"kind":"request"}
+{"timestamp":"2026-03-30T12:00:02Z","src_ip":"10.0.0.5","dst_ip":"10.0.0.77","src_port":50125,"dst_port":502,"unit_id":1,"function_code":16,"address":40010,"quantity":2,"values":[1,2],"kind":"request"}
+{"timestamp":"2026-03-30T12:00:03Z","src_ip":"10.0.0.5","dst_ip":"10.0.0.10","src_port":50126,"dst_port":502,"unit_id":2,"function_code":8,"kind":"request"}
+{"timestamp":"2026-03-30T12:00:10Z","src_ip":"10.0.0.5","dst_ip":"10.0.0.10","src_port":50127,"dst_port":502,"unit_id":1,"function_code":23,"read_address":300,"read_quantity":2,"write_address":40010,"write_quantity":2,"address":40010,"quantity":2,"values":[10,11],"kind":"request"}
+
